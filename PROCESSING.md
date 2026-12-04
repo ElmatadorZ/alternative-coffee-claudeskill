@@ -2,6 +2,12 @@
 
 **Comprehensive processing intelligence for Alternative Coffee Claude**
 
+> **How to read the numbers in this file.** Chemistry ranges, altitudes, yields and price premiums are
+> indicative ranges for reasoning, not measurements of any particular lot. Premiums and market figures
+> are impressions that move every season `[UNVERIFIED]`. Fermentation times and temperatures depend on
+> altitude, ambient temperature and microbial load. When a decision depends on a number, measure it or cite a source.
+> Sourced values carry `[R#]` tags that point to [`REFERENCES.md`](REFERENCES.md).
+
 ---
 
 ## 🎯 PROCESSING OVERVIEW
@@ -60,7 +66,7 @@ Export
 
 **Key variables:**
 1. **Time:** 24-72 hours (varies by temperature, altitude)
-2. **Temperature:** 18-22°C ideal (tropical = faster, highland = slower)
+2. **Temperature:** 18-22°C ideal (tropical = faster, highland = slower) — Practice [UNVERIFIED as an optimum]
 3. **pH:** Starts ~5.5, drops to ~4.0-4.5 (acidity)
 4. **Microbiology:** 
    - **Bacteria:** Lactic acid bacteria (LAB), acetic acid bacteria
@@ -97,14 +103,14 @@ Export
 - **Result:** Ultra-clean, intense acidity (phosphoric acid character)
 
 ### Drying Phase:
-**Target:** 10-12% moisture content
+**Target:** 10-12% moisture content, and water activity below 0.70 aw (SCA specialty grade) [R1]
 **Methods:**
 1. **Patio drying:** Thin layer (2-3 cm) on raised beds/patios
 2. **African beds:** Raised mesh beds (better airflow)
 3. **Mechanical dryer:** Guardiola dryer (faster, controlled)
 
 **Key variables:**
-- **Temperature:** Max 40-45°C (higher = case hardening, cracks)
+- **Temperature:** keep at or below ~40°C. In a controlled study, 45°C lowered the physiological quality of pulped coffee and, at 40°C, faster drying lowered its cup score; naturals were less affected by the 40→45°C step [R12]. "Case hardening, cracks" at higher temperatures is practice, not from that study
 - **Airflow:** Critical for even drying, prevent mold
 - **Thickness:** Thinner layer = faster, more even
 - **Turning:** Every 30-60 min (prevent fermentation pockets)

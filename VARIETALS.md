@@ -3,6 +3,13 @@
 **Complete variety database for Alternative Coffee Claude**
 **Version 2.0 — Enhanced with Python-style data structures and Drip on Ice brewing**
 
+> **How to read the numbers in this file.** Chemistry ranges, altitudes, yields and price premiums are
+> indicative ranges for reasoning, not measurements of any particular lot. Premiums and market figures
+> are impressions that move every season `[UNVERIFIED]`. Roast temperatures are bean-probe readings that
+> differ between machines. When a decision depends on a number, measure it or cite a source.
+> Sourced values carry `[R#]` tags that point to [`REFERENCES.md`](REFERENCES.md). Where a variety block
+> shows species-level chemistry, no variety-specific measurement has been sourced yet.
+
 ---
 
 ## 📋 CLASSIFICATION HIERARCHY
@@ -10,14 +17,18 @@
 ```python
 coffee_species_tree = {
     "genus": "Coffea",
-    "species_count": 124,
+    "species_count": 124,  # ~124 after Psilanthus was merged into Coffea in 2011; 103 before [R8]
     "commercially_significant": 2,
     
     "arabica": {
         "scientific_name": "Coffea arabica",
-        "global_production_percent": 60,
-        "chromosome_count": 44,  # diploid
+        "global_production_percent": 60,  # ~60–70% depending on year and source [UNVERIFIED for any given year]
+        "chromosome_count": 44,  # allotetraploid (2n = 44): C. eugenioides × C. canephora [R7]
         "self_pollinating": True,
+        "green_composition_g_per_100g": {  # Farah 2012, Table 2.1 [R9]
+            "sucrose": (6.0, 9.0), "caffeine": (0.9, 1.3), "chlorogenic_acids": (4.1, 7.9),
+            "lipids": (15.0, 17.0), "protein": (10.0, 11.0)
+        },
         
         "lineages": {
             "typica": {
@@ -43,10 +54,14 @@ coffee_species_tree = {
     
     "robusta": {
         "scientific_name": "Coffea canephora",
-        "global_production_percent": 40,
-        "chromosome_count": 22,  # diploid, different from arabica
+        "global_production_percent": 40,  # remainder; varies by year
+        "chromosome_count": 22,  # diploid (2n = 22); a parent of arabica [R7]
         "self_pollinating": False,  # cross-pollinating
-        "varieties": ["Robusta", "Conilon", "Nganda"]
+        "varieties": ["Robusta", "Conilon", "Nganda"],
+        "green_composition_g_per_100g": {  # Farah 2012, Table 2.1 [R9]
+            "sucrose": (0.9, 4.0), "caffeine": (1.5, 2.5), "chlorogenic_acids": (6.1, 11.3),
+            "lipids": (7.0, 10.0), "protein": (11.0, 15.0)
+        }
     }
 }
 ```
@@ -60,7 +75,7 @@ typica = {
     "genetics": {
         "origin": "Ethiopia → Yemen (1400s) → Java (1600s) → Americas (1700s)",
         "genetic_diversity": "LOW (bottleneck from limited seed transport)",
-        "lineage": "Foundation for 90% of Latin American arabica"
+        "lineage": "With Bourbon, the genetic base of most traditional Latin American arabica [share UNVERIFIED]"
     },
     
     "morphology": {
@@ -91,11 +106,11 @@ typica = {
     },
     
     "chemistry_at_1500masl": {
-        "sugars_percent": (9, 11),
-        "caffeine_percent": (1.2, 1.5),
-        "chlorogenic_acids_percent": (6.5, 8.5),
-        "lipids_percent": (15, 17),
-        "proteins_percent": (11, 13),
+        "sucrose_percent": (6.0, 9.0),  # C. arabica species range [R9]; variety-specific value not sourced
+        "caffeine_percent": (0.9, 1.3),  # species range [R9]
+        "chlorogenic_acids_percent": (4.1, 7.9),  # species range [R9]
+        "lipids_percent": (15, 17),  # species range [R9]
+        "proteins_percent": (10, 11),  # species range [R9]
         "organic_acids": {
             "malic": "HIGH (apple-like)",
             "citric": "MEDIUM-HIGH",
@@ -237,12 +252,12 @@ geisha = {
     },
     
     "chemistry_panama_1700masl": {
-        "sugars_percent": (10, 12),  # Very high
-        "caffeine_percent": (1.1, 1.3),
+        "sucrose_percent": (6.0, 9.0),  # C. arabica species range [R9]; variety-specific value not sourced
+        "caffeine_percent": (0.9, 1.3),  # species range [R9]
         
         "volatile_compounds_mg_per_kg": {
-            "linalool": (15, 25),  # VERY HIGH (jasmine aroma)
-            "geraniol": (8, 15),  # HIGH (rose aroma)
+            "linalool": (15, 25),  # [UNVERIFIED] — no source found for these levels
+            "geraniol": (8, 15),  # [UNVERIFIED]
             "beta_damascenone": (0.5, 1.5),  # Tea-like
             "note": "Floral volatiles 2-3x higher than Typica"
         },
@@ -273,7 +288,7 @@ geisha = {
         "critical_temperatures": {
             "linalool_boiling_point_c": 198,
             "geraniol_boiling_point_c": 230,
-            "warning": "Drop before 206°C to preserve linalool"
+            "warning": "Hypothesis: lighter drops may retain more floral volatiles such as linalool — a boiling point is not a retention threshold inside a bean; cup to confirm [UNVERIFIED]"
         },
         
         "profile_targets": {
@@ -306,7 +321,7 @@ geisha = {
             "grind_comandante": (21, 23),
             "time_min": (2.5, 3.0),
             "flavor_impact": "EXCEPTIONAL — floral aromatics locked by instant chill",
-            "chemistry": "Volatile linalool (jasmine) trapped at 5°C, prevented from evaporating"
+            "chemistry": "Fast chilling shortens time hot, so fewer volatiles are lost — sensory benefit plausible, not measured here"
         },
         
         "cupping": {
@@ -406,10 +421,10 @@ bourbon_family = {
         },
         
         "chemistry": {
-            "sugars_percent": (9.5, 11.5),  # Higher than Typica
-            "caffeine_percent": (1.2, 1.5),
-            "chlorogenic_acids_percent": (6, 8),
-            "lipids_percent": (16, 18),
+            "sucrose_percent": (6.0, 9.0),  # C. arabica species range [R9]; variety-specific value not sourced
+            "caffeine_percent": (0.9, 1.3),  # species range [R9]
+            "chlorogenic_acids_percent": (4.1, 7.9),  # species range [R9]
+            "lipids_percent": (15, 17),  # species range [R9]
             
             "organic_acids": {
                 "citric": "MEDIUM-HIGH",
@@ -460,7 +475,7 @@ bourbon_family = {
         },
         
         "chemistry": {
-            "sugars_percent": (10, 12),  # Higher than Red
+            "sucrose_percent": (6.0, 9.0),  # C. arabica species range [R9]; variety-specific value not sourced
             "note": "Sweeter profile, less acidity"
         },
         
