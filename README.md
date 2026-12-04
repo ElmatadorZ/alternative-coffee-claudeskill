@@ -22,10 +22,11 @@ own cupping table.
 | [`SKILL.md`](SKILL.md) | The skill: routing, eight analysis modes, core engines, output format, quality gates |
 | [`VARIETALS.md`](VARIETALS.md) | Reference: genetic lineages, variety profiles, roasting adjustments by variety |
 | [`PROCESSING.md`](PROCESSING.md) | Reference: washed, natural, honey, anaerobic and wet-hulled processing; fermentation science; defects |
+| [`REFERENCES.md`](REFERENCES.md) | 13 verified sources behind the `[R#]` tags, and the evidence levels every claim is held to |
 | [`tools/validate_skill.py`](tools/validate_skill.py), [`tests/`](tests/) | Checks that the skill is installable, complete and internally consistent — run in CI on every push |
 | [`docs/history/`](docs/history/) | Documents from the v1.0 release, kept for the record |
 
-`SKILL.md` points the model to the two reference files when a question needs them.
+`SKILL.md` points the model to the reference files when a question needs them.
 
 ---
 
@@ -48,6 +49,13 @@ Name a mode in your message to force it (`ROAST MODE: …`), or let the skill ch
 ---
 
 ## How it stays honest
+
+Every claim is placed on an evidence level — **Standard**, **Peer-reviewed**, **Practice**,
+**Inference** or **Unverified** — and sourced claims carry an `[R#]` tag that resolves to
+[`REFERENCES.md`](REFERENCES.md). Each reference there was checked against the publisher, an index
+(PubMed, AGRIS) or the issuing body; a test fails if any tag points to a missing entry or an entry has
+no DOI, URL, PubMed ID or ISBN. A study supports a claim under its own conditions; applying it to a
+different farm, variety or brewer is labelled as inference.
 
 - **A diagnosis from a description is a hypothesis**, with the signs that would confirm it and the
   point at which a lab or an agronomist is needed.
@@ -105,8 +113,10 @@ python -m pytest -q
 - **No live data.** Green coffee prices, weather and market conditions must come from you.
 - **Reference coverage is uneven.** Varieties and processing have reference files; roasting, water,
   disease identification and business do not yet, and are answered from first principles.
-- **Variety chemistry and premiums are indicative.** The figures in `VARIETALS.md` are ranges for
-  reasoning, not measurements of your lot.
+- **Variety chemistry and premiums are indicative.** `VARIETALS.md` uses species-level composition
+  ranges [R9]; variety-level chemistry and price premiums are not yet sourced.
+- **Some practice is still unsourced.** Roast-stage temperatures, DTR ranges and extraction order are
+  labelled as practice; `REFERENCES.md` lists what still needs a source.
 
 See the [Changelog](Changelog.md) for what changed in 1.1.0 and what is planned.
 

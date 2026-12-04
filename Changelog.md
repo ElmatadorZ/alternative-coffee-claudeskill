@@ -56,6 +56,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Cherry development time corrected (roughly 7–9 months for Arabica, not 120 days).
 
 ### Added
+- **`REFERENCES.md`**: 13 verified sources (SCA standards; UC Davis brewing studies; Lashermes 1999;
+  Davis 2011; Farah 2012; Vaast 2006; Bertrand 2006; Alves 2017; Schenker 2000), each with a DOI,
+  URL, PubMed ID or ISBN, and five **evidence levels** — Standard, Peer-reviewed, Practice,
+  Inference, Unverified — that every claim in the skill is held to.
+- `[R#]` citations in `SKILL.md`, `VARIETALS.md` and `PROCESSING.md`. Variety chemistry replaced by
+  sourced species ranges (Farah 2012): arabica sucrose 6–9 g/100 g, caffeine 0.9–1.3, chlorogenic
+  acids 4.1–7.9 — the old values (sugars 9–12, caffeine 1.2–1.5) had no source and were high.
+- Grounds retention now sourced: ~2 g/g in drip (practice), 2.48 ± 0.19 g/g measured in full
+  immersion (Liang et al. 2021). Brew temperature reframed as an extraction lever: at matched TDS and
+  extraction, 87–93 °C brews tasted alike (Batali et al. 2020).
+- Tests: every `[R#]` resolves; every reference is checkable; evidence levels are defined.
 - **DIRECT mode** and a proportionality rule: simple questions get short answers.
 - Scientific-honesty rules: numbers are starting points; never invent facts about real people or lots.
 - Narrative mode uses placeholders for any fact the user did not provide.

@@ -64,3 +64,30 @@ def test_drip_on_ice_yield_accounts_for_retention():
 def test_golden_cup_range_is_cited_correctly():
     """SCA Golden Cup strength is 1.15–1.35 % TDS; 1.15–1.45 is no published standard."""
     assert not re.search(r"1\.15\s*[-–]\s*1\.45", BODY)
+
+
+REFS = (ROOT / "REFERENCES.md").read_text(encoding="utf-8")
+
+
+def test_every_citation_resolves():
+    """A citation tag that points nowhere is an invented citation."""
+    defined = set(re.findall(r"^\*\*\[(R\d+)\]\*\*", REFS, re.M))
+    for name in ("SKILL.md", "VARIETALS.md", "PROCESSING.md"):
+        used = set(re.findall(r"\[(R\d+)\]", (ROOT / name).read_text(encoding="utf-8")))
+        missing = used - defined
+        assert not missing, f"{name} cites {sorted(missing)}, not in REFERENCES.md"
+
+
+def test_every_reference_is_checkable():
+    """Each entry must carry a DOI, a URL, a PubMed ID or an ISBN, so a reader can verify it."""
+    entries = re.split(r"^\*\*\[R\d+\]\*\*", REFS, flags=re.M)[1:]
+    assert entries, "no references found"
+    for e in entries:
+        body = e.split("\n\n**[")[0]
+        assert re.search(r"doi\.org/|https?://|PubMed \d+|ISBN [\d-]+", body), \
+            f"reference without a way to check it: {body[:80]!r}"
+
+
+def test_skill_states_evidence_levels():
+    for level in ("Standard", "Peer-reviewed", "Practice", "Inference", "Unverified"):
+        assert level in BODY, f"evidence level '{level}' not defined in SKILL.md"
