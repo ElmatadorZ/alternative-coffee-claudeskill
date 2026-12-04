@@ -22,7 +22,7 @@ own cupping table.
 | [`SKILL.md`](SKILL.md) | The skill: routing, eight analysis modes, core engines, output format, quality gates |
 | [`VARIETALS.md`](VARIETALS.md) | Reference: genetic lineages, variety profiles, roasting adjustments by variety |
 | [`PROCESSING.md`](PROCESSING.md) | Reference: washed, natural, honey, anaerobic and wet-hulled processing; fermentation science; defects |
-| [`REFERENCES.md`](REFERENCES.md) | 20 verified sources behind the `[R#]` tags, and the evidence levels every claim is held to |
+| [`REFERENCES.md`](REFERENCES.md) | 22 verified sources behind the `[R#]` tags, and the evidence levels every claim is held to |
 | [`tools/validate_skill.py`](tools/validate_skill.py), [`tests/`](tests/) | Checks that the skill is installable, complete and internally consistent — run in CI on every push |
 | [`docs/history/`](docs/history/) | Documents from the v1.0 release, kept for the record |
 

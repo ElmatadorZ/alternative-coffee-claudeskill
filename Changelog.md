@@ -56,14 +56,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Cherry development time corrected (roughly 7–9 months for Arabica, not 120 days).
 
 ### Added
-- **`REFERENCES.md`**: 20 verified sources (SCA standards; UC Davis brewing studies; Lashermes 1999;
+- **`REFERENCES.md`**: 22 verified sources (SCA standards; UC Davis brewing studies; Lashermes 1999;
   Davis 2011; Farah 2012; Vaast 2006; Bertrand 2006; Alves 2017; Schenker 2000), each with a DOI,
   URL, PubMed ID or ISBN, and five **evidence levels** — Standard, Peer-reviewed, Practice,
   Inference, Unverified — that every claim in the skill is held to.
-- **Roasting sources** [R14]–[R20]: development time vs flavour at equal colour (Münchow 2020);
+- **Roasting sources** [R14]–[R22]: development time vs flavour at equal colour (Münchow 2020);
   titratable acidity peaking at first crack (Anokye-Bempah 2024); roast loss and chlorogenic-acid
   kinetics (Perrone 2010; Moon 2009); volatiles by roast intensity (Moon & Shibamoto 2009);
-  acrylamide formation (Bagdonaite 2008); exothermic onset (Bustos-Vanegas 2025). Roast mode now
+  acrylamide formation (Bagdonaite 2008); exothermic onset (Bustos-Vanegas 2025); degassing by roast
+  degree and after grinding (Smrke 2018) and CO2 precursors (Food Chemistry 2017). Roast mode now
   separates what is sourced from practice: "exothermic after first crack" corrected (reactions turn
   net exothermic before first crack); DTR, RoR, first-crack temperature and defect diagnosis
   labelled as practice.

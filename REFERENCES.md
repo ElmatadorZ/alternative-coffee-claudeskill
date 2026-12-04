@@ -171,10 +171,26 @@ https://doi.org/10.3389/frfst.2025.1603783
 exothermic reaction period begins at about 150 °C. Model result for one setup — other estimates
 differ.
 
+**[R21]** Smrke, S., Wellinger, M., Suzuki, T., Balsiger, F., Opitz, S. E. W., & Yeretzian, C. (2018).
+Time-resolved gravimetric method to assess degassing of roasted coffee. *Journal of Agricultural and
+Food Chemistry*, 66, 5293–5300. https://doi.org/10.1021/acs.jafc.7b03310
+— Arabica whole beans at 35 °C, 400 h: total gas 2.5–2.8 mg/g (light), 4.7–6.6 mg/g (medium),
+8.5–11.9 mg/g (dark); roast degree had a stronger effect than roast speed; for medium and dark roasts
+faster roasts released more. Light roasts were still degassing about one month after roasting. Ground
+coffee released up to 75 % of its trapped gas within ~90 s of grinding; Arabica up to ~3.0 mg/g,
+Robusta up to ~3.9 mg/g.
+
+**[R22]** Authors not verified here (2017). Investigation of CO2 precursors in roasted coffee. *Food
+Chemistry*, 219, 185–192. https://doi.org/10.1016/j.foodchem.2016.09.095
+— Chlorogenic acid released little CO2 under roasting conditions (its caffeic-acid moiety released
+> 98 %, so hydrolysis may be rate-limiting); a glycine–sucrose model released a large amount, pointing
+to Maillard reactions; CO2 also came from insoluble proteins and polysaccharides.
+
 ## Not yet sourced
 
 These statements remain in the skill as practice or inference and are labelled where they appear:
-roast-stage temperature bands and the first-crack temperature (probe- and machine-dependent), the
+roast-stage temperature bands and the first-crack temperature, rest-day targets after roasting,
+the effect of humidity on degassing, (probe- and machine-dependent), the
 development time *ratio* as a target, rate-of-rise rules, roast-defect diagnosis (tipping, facing,
 baking), the order in which compound classes extract, calcium/magnesium flavour effects,
 wholesale/retail markups, variety-level chemistry beyond the species ranges in [R9], and price

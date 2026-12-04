@@ -284,6 +284,8 @@ itself, never with another machine's numbers.
 
 3. DEVELOPMENT (first crack → drop)
    - Continued pyrolysis, caramelization, CO2 formation; colour and flavour still moving fast
+   - CO2 comes mainly from Maillard reactions and from proteins and polysaccharides; chlorogenic
+     acid itself releases little under roasting conditions [R22]
 
 📍 FIRST CRACK
 Temperature: commonly ~196-205°C bean probe — Practice, machine-dependent [UNVERIFIED as a constant]
@@ -292,6 +294,15 @@ Bean expansion: large volume increase; how much depends on the roasting process,
 Acidity: titratable acidity rises during roasting, peaks around first crack, and has fallen back to
   roughly its starting level by second crack (5-kg drum, commercial scale) [R15] — the chemical
   reason lighter roasts read brighter
+
+📍 DEGASSING & REST — Peer-reviewed [R21] (Arabica whole beans at 35°C; Arabica/Robusta ground)
+Darker roast → more gas: whole beans released ~2.5–2.8 mg/g (light), ~4.7–6.6 (medium), ~8.5–11.9 (dark)
+  over 400 h; roast degree mattered more than roast speed; faster roasts released more at medium/dark
+Light roasts degas slowly: still releasing gas about a month after roasting
+Grinding releases it fast: up to 75% of trapped gas within ~90 s of grinding
+Practical reading (inference): rest darker roasts less than lighter ones before brewing or packing;
+  grind just before brewing; use one-way valve bags; a lively bloom is a freshness sign, not a quality
+  score. Rest-day targets (e.g. "7–14 days") are Practice — set them by cupping your own roasts
 
 📍 ROAST PROFILE ANALYSIS
 Development time (first crack → drop) — Peer-reviewed:
@@ -531,8 +542,8 @@ Ambient temp: 28-35°C (hot climate)
   → Serve immediately → Prevents dilution
 
 Humidity: High
-  → Coffee absorbs moisture → Grind fresh (within 15 min)
-  → Degassing faster → Bloom is critical
+  → Grind just before brewing — ground coffee loses most of its trapped gas within minutes [R21]
+  → Effect of humidity on degassing: not sourced [UNVERIFIED]; bloom matters for any fresh roast
 
 Water: measure it — TDS and hardness vary by city, building and filter
   → Compare with the SCA standard above; hard water → descale on a schedule set by measurement
