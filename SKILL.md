@@ -267,53 +267,58 @@ Environmental temperature: [ET/drum temp]
 Airflow: [heat distribution, chaff removal]
 Batch size: [thermal mass, heat absorption]
 
-📍 ROAST STAGES
-Temperatures below are typical bean-probe readings. Probe position, probe type and batch size shift
-them by several degrees, so compare a roaster with itself, never with another machine's numbers.
+📍 ROAST STAGES (Practice — temperatures are typical bean-probe readings)
+Probe position, probe type and batch size shift these by several degrees, so compare a roaster with
+itself, never with another machine's numbers.
 
-1. DRYING (0-5min, up to ~160°C)
-   - Moisture evaporation
-   - Endothermic (absorbs heat)
+1. DRYING (to ~160°C)
+   - Moisture evaporation dominates; net endothermic
    - Yellow → tan color
 
-2. MAILLARD (5-9min, 160-180°C)
-   - Amino acids + reducing sugars → browning
-   - Flavor precursor development
-   - Tan → brown color
+2. MAILLARD / BROWNING (~160°C to first crack)
+   - Amino acids + reducing sugars → browning, flavour precursors
+   - Reactions turn net exothermic during roasting — one heat-transfer model places the onset near
+     150°C [R20]; published estimates vary, so treat any single number as approximate
+   - Acrylamide peaks in the first minutes of roasting, then falls as roasting continues; Robusta
+     forms several times more than Arabica (asparagine is the limiting precursor) [R19]
 
-3. DEVELOPMENT (after First Crack, ~196°C)
-   - Exothermic (releases heat)
-   - Caramelization
-   - CO2 buildup → cracking
-   - Flavor actualization
+3. DEVELOPMENT (first crack → drop)
+   - Continued pyrolysis, caramelization, CO2 formation; colour and flavour still moving fast
 
-📍 FIRST CRACK PHYSICS
-Temperature: ~196-205°C (varies by density, variety)
-Mechanism: Water vapor + CO2 pressure → cell wall rupture
-Sound: Popcorn-like cracking
+📍 FIRST CRACK
+Temperature: commonly ~196-205°C bean probe — Practice, machine-dependent [UNVERIFIED as a constant]
+Mechanism: accumulated steam pressure cracks the bean [R14]; gases from roasting add to it (inference)
 Bean expansion: large volume increase; how much depends on the roasting process, not degree alone [R13]
-Heat release: Exothermic reaction
+Acidity: titratable acidity rises during roasting, peaks around first crack, and has fallen back to
+  roughly its starting level by second crack (5-kg drum, commercial scale) [R15] — the chemical
+  reason lighter roasts read brighter
 
 📍 ROAST PROFILE ANALYSIS
-Development Time Ratio (DTR): [time after FC / total time]
-  - Common working range: ~15–25%
-  - DTR is a pacing measure, not a roast degree: a short DTR at a high drop temperature can still
-    be dark, a long DTR at a low drop temperature can still be light. Degree comes from end
-    temperature and colour (measure colour if you can)
-  - Too short for the batch → underdeveloped (grassy, sour); too long → flat, roasty
-
-Rate of Rise (RoR): [ΔT/Δt, °C per minute]
-  - Declining RoR = good (smooth energy absorption)
-  - Flicking/crashing RoR = bad (baked/uneven)
+Development time (first crack → drop) — Peer-reviewed:
+  - At the same roast colour, development time changed flavour more than time to first crack;
+    longer development lowered acidity and sweetness and raised bitterness [R14]
+  - So two roasts with identical colour can taste different: report colour AND development time
+Development Time Ratio (DTR = development time ÷ total time) — Practice:
+  - Common working range ~15–25%; the ratio itself has not been tested as such in [R14]
+  - DTR is pacing, not degree: degree comes from end temperature, colour and roast loss
+Roast degree, measured — Peer-reviewed:
+  - Weight (roast) loss tracks roast degree and can be modelled from it [R16]; weigh green in and
+    roasted out every batch, and measure colour when you can
+Rate of Rise (RoR): [ΔT/Δt, °C per minute] — Practice
+  - A smoothly declining RoR is the usual target; a flick or crash late in the roast is commonly
+    linked to baked or uneven flavour [UNVERIFIED as a causal rule — cup to confirm]
 
 📍 CHEMISTRY
-Maillard products: [pyrazines, furans, thiophenes]
-Caramelization: [sucrose → caramel compounds]
-Strecker degradation: [amino acids → aldehydes]
-Chlorogenic acids: [degrade → quinic acid, caffeic acid]
-  - Over-roast → bitter, astringent
+Maillard + Strecker: amino acids + sugars → browning, aldehydes, pyrazines (established chemistry)
+Volatiles shift with intensity: some peak under mild roasting then decline; pyridines and pyrroles
+  increase with roasting intensity [R18]
+Chlorogenic acids degrade with roast intensity: roughly half lost at 230°C/12 min, near trace at
+  250°C/21 min (lab roasts) [R17]; degradation follows first-order kinetics up to moderately dark
+  roasts [R16] — less CGA, higher brew pH [R17]
+Sucrose: largely consumed by medium roast (caramelization, Maillard) — inference from [R9] + roasting
+  chemistry; quantify only with a source
 
-📍 DEFECTS
+📍 DEFECTS (Practice — visual and sensory diagnosis; confirm on the cupping table)
 Tipping: [scorched tips, too much heat too fast]
 Facing: [scorched face, uneven heat distribution]
 Baked: [flat RoR, prolonged Maillard, muted flavor]
@@ -326,7 +331,7 @@ Profile strategy:
   - High heat early (momentum)
   - Controlled Maillard (sweetness development)
   - Moderate development (balance)
-  - DTR typically 18-22%
+  - DTR typically 18-22% (Practice), always read together with colour and development time
   - Drop temperature: set per coffee by cupping, not by a fixed number — a value that works on one
     roaster is not transferable to another
 ```

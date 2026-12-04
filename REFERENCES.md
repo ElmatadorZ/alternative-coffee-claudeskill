@@ -124,10 +124,59 @@ AGRIS record: https://agris.fao.org/search/en/records/65e012417c7033e84bf0075e
 — Roasted to the same degree, high-temperature roasts had greater bean volume, pore volume and larger
 micropores than low-temperature roasts: expansion depends on the roasting process, not degree alone.
 
+**[R14]** Münchow, M., Alstrup, J., Steen, I., & Giacalone, D. (2020). Roasting conditions and coffee
+flavor: A multi-study empirical investigation. *Beverages*, 6(2), 29.
+https://doi.org/10.3390/beverages6020029
+— Eight studies, mainly a 1-kg Probat drum roaster: at the same colour, development time affected
+all nine sensory attributes and time to first crack five; longer development lowered acidity and
+sweetness and raised bitterness. The paper does not test the development time *ratio*.
+
+**[R15]** Anokye-Bempah, L., Styczynski, T., de Andrade Teixeira Fernandes, N., Gervay-Hague, J.,
+Ristenpart, W. D., & Donis-González, I. R. (2024). The effect of roast profiles on the dynamics of
+titratable acidity during coffee roasting. *Scientific Reports*, 14, 8237.
+https://doi.org/10.1038/s41598-024-57256-y
+— 5-kg commercial drum roaster: titratable acidity peaked around first crack for every profile and
+origin tested, and returned to roughly its initial value by second crack.
+
+**[R16]** Perrone, D., Donangelo, R., Donangelo, C. M., & Farah, A. (2010). Modeling weight loss and
+chlorogenic acids content in coffee during roasting. *Journal of Agricultural and Food Chemistry*,
+58(23), 12238–12243. https://doi.org/10.1021/jf102110u
+— Weight loss modelled with r = 0.99 as an objective measure of roast degree; chlorogenic acid
+degradation followed first-order Arrhenius kinetics, best for light to moderately dark roasts.
+
+**[R17]** Moon, J.-K., Yoo, H. S., & Shibamoto, T. (2009). Role of roasting conditions in the level of
+chlorogenic acid content in coffee beans: correlation with coffee acidity. *Journal of Agricultural
+and Food Chemistry*, 57. PubMed 19530715.
+— Total chlorogenic acids fell to nearly 50 % at 230 °C/12 min and to almost trace levels at
+250 °C/21 min; total caffeoylquinic acids correlated with pH.
+
+**[R18]** Moon, J.-K., & Shibamoto, T. (2009). Role of roasting conditions in the profile of volatile
+flavor chemicals formed from coffee beans. *Journal of Agricultural and Food Chemistry*, 57(13),
+5823–5831. https://doi.org/10.1021/jf901136e
+— Light (230 °C/12 min) to French (250 °C/21 min): some volatiles formed at high levels under mild
+roasting then decreased; more pyridines and pyrroles formed at high roasting intensity.
+
+**[R19]** Bagdonaite, K., Derler, K., & Murkovic, M. (2008). Determination of acrylamide during
+roasting of coffee. *Journal of Agricultural and Food Chemistry*, 56(15), 6081–6086.
+https://doi.org/10.1021/jf073051p
+— Acrylamide was highest in the first minutes of roasting (3800 ng/g Robusta, 500 ng/g Arabica) and
+decreased with longer roasting; Robusta averaged 708 ng/g vs 374 ng/g Arabica; asparagine is the
+limiting precursor.
+
+**[R20]** Bustos-Vanegas, J. D., Martins, M. A., Corrêa, P. C., Baptestini, F. M., & de Oliveira,
+G. H. H. (2025). Modeling and simulation of coffee bean heating during roasting: effect of heat
+generation. *Frontiers in Food Science and Technology*, 5, 1603783.
+https://doi.org/10.3389/frfst.2025.1603783
+— Single-bean heat-transfer model fitted to thermocouple data (drum roaster, 200–280 °C): an
+exothermic reaction period begins at about 150 °C. Model result for one setup — other estimates
+differ.
+
 ## Not yet sourced
 
 These statements remain in the skill as practice or inference and are labelled where they appear:
-roast-stage temperature bands and first-crack temperature (probe- and machine-dependent), DTR ranges,
-the order in which compound classes extract, calcium/magnesium flavour effects, wholesale/retail
-markups, variety-level chemistry beyond the species ranges in [R9], and price premiums by variety.
-Adding a verified source for any of them is the most useful contribution to this repository.
+roast-stage temperature bands and the first-crack temperature (probe- and machine-dependent), the
+development time *ratio* as a target, rate-of-rise rules, roast-defect diagnosis (tipping, facing,
+baking), the order in which compound classes extract, calcium/magnesium flavour effects,
+wholesale/retail markups, variety-level chemistry beyond the species ranges in [R9], and price
+premiums by variety. Adding a verified source for any of them is the most useful contribution to
+this repository.
