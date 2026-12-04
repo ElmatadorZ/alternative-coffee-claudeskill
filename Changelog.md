@@ -31,6 +31,50 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.1.0] - 2026-12-04
+
+### Fixed — SKILL.md was truncated
+- The v1.0.1 Drip on Ice edit (March 2026) cut `SKILL.md` off in the middle of Mode 7. Mode 7's
+  body, **Mode 8 (Full System)**, the four core engines, the output structure, the knowledge-base
+  index, the quality gates and the final directive were missing from every install since then.
+  Restored from history, with the corrections below.
+- **Development Time Ratio** guidance was inverted (it implied a short DTR means a dark roast).
+  DTR is pacing, not degree; degree comes from end temperature and colour.
+- **Brewing strength** was cited as "1.15–1.45% (SCAA standard)", which is no published standard.
+  Now: SCA Golden Cup 1.15–1.35%, European chart 1.30–1.55%.
+- **Water** guidance (TDS 50–150 ppm) contradicted the SCA water standard; now cites it
+  (TDS 150 mg/L, 75–250; calcium hardness 68 mg/L; alkalinity 40 mg/L; pH 7.0).
+- Drip on Ice also claimed the ice "neutralizes" bitterness from hot water; chilling removes nothing
+  that was extracted. Bloom aligned to ≈2× dose.
+- **Drip on Ice** recipe claimed 300 g in the cup from 220 g water + 80 g ice, ignoring the ~2 g of
+  water each gram of coffee retains (real yield ≈ 240 g). Recipe rebuilt with an explicit mass
+  balance (30 g dose, 250 g water, 80 g ice → ≈ 270 g).
+- **Arabica** was labelled diploid; it is allotetraploid (2n = 4x = 44).
+- Invented or unsourced specifics removed or marked `[UNVERIFIED]`: "95 °C → 5 °C in < 10 s",
+  "Bangkok TDS ~150 ppm", a fixed 70 %+ margin computed from bean cost alone, a fixed Ethiopian
+  drop temperature, a linalool boiling-point rule.
+- Cherry development time corrected (roughly 7–9 months for Arabica, not 120 days).
+
+### Added
+- **DIRECT mode** and a proportionality rule: simple questions get short answers.
+- Scientific-honesty rules: numbers are starting points; never invent facts about real people or lots.
+- Narrative mode uses placeholders for any fact the user did not provide.
+- Thailand context (northern Arabica, southern Robusta; ask, don't infer from the province).
+- Green-coffee water activity standard (< 0.70 aw) next to moisture.
+- Confidence as HIGH / MEDIUM / LOW with its basis, instead of unexplained percentages.
+- `tests/test_completeness.py`: fence balance, every routed mode and core section present, referenced
+  files exist, drip-on-ice mass balance, Golden Cup range. 7 of its 8 checks fail on 1.0.x.
+- Reading notes in `VARIETALS.md` and `PROCESSING.md` on how to treat their figures.
+
+### Changed
+- README rewritten to match the repository: it advertised `ROASTING.md`, `EXTRACTION.md`,
+  `BUSINESS.md` and `STORYTELLING.md`, which never existed, and a `.skill` download that is not
+  published. Install steps now describe the actual files.
+- The knowledge-base index in `SKILL.md` lists only reference files that exist.
+- Release-era documents (`BUG_FIX_REPORT.md`, deployment guides) moved to `docs/history/`.
+
+---
+
 ## [1.0.0] - 2026-03-19
 
 ### 🎉 Initial Release — MASTERPIECE

@@ -1,377 +1,118 @@
-# ☕ ALTERNATIVE COFFEE INTELLIGENCE — README
+# ☕ Alternative Coffee Intelligence
 
-**Version 1.0-MASTERPIECE**  
-**Alternative Slowbar × Genesis Mind × Coffee Science**
+**Version 1.1.0 · Alternative Slowbar : Roaster · CC0-1.0**
 
----
-
-## 🎯 WHAT IS THIS?
-
-Alternative Coffee Intelligence is a **comprehensive coffee analysis system** that combines:
-- **First Principle thinking** (strip to physics/chemistry/biology)
-- **System Thinking** (map cause-effect, feedback loops)
-- **Alternative Slowbar philosophy** (science-driven, farmer-first, no BS)
-- **Full coffee ecosystem coverage** (seed to cup to business)
-
-**Not a recipe bot. Not a coffee romantic. A scientific analysis engine.**
-
----
-
-## 📦 WHAT'S INCLUDED
-
-### Core Skill File:
-- **SKILL.md** (661 lines)
-  - 8 specialized modes (Terroir, Agro, Process, Roast, Brew, Strategy, Narrative, Full System)
-  - 4 core engines (First Principle, System Thinking, Alternative Slowbar Lens, Sensory Science)
-  - Clear execution protocol
-  - Quality gates
-
-### Reference Files:
-- **VARIETALS.md** (393 lines) — Genetic intelligence, 20+ varieties, roasting adjustments
-- **PROCESSING.md** (533 lines) — 5 processing methods, fermentation science, defect diagnosis
-- **ROASTING.md** — Physics, chemistry, profile analysis
-- **EXTRACTION.md** — Brew science, water chemistry, troubleshooting
-- **BUSINESS.md** — Operations, pricing, supply chain
-- **STORYTELLING.md** — Alternative Slowbar narrative frameworks
-
-**Total: ~3,000+ lines of coffee intelligence**
-
----
-
-## 🎓 DOMAINS COVERED
-
-### 1. **TERROIR & ORIGIN** (Varietal + Geography + Climate)
-- Coffee genetics (Arabica varieties, F1 hybrids, Robusta)
-- Geography impact (altitude, latitude, soil, microclimate)
-- Climate systems (temperature, rainfall, seasonality)
-- Terroir signature analysis
-
-### 2. **CULTIVATION & AGRONOMY**
-- Tree physiology (growth cycle, flowering, fruiting)
-- Soil management (pH, nutrients, drainage)
-- Shade management (%, species, light filtering)
-- Disease diagnosis (Coffee Leaf Rust, CBD, etc.)
-- Pest management (organic vs chemical)
-- Pruning strategies
-
-### 3. **POST-HARVEST PROCESSING**
-- Washed (wet process, fermentation science)
-- Natural (dry process, drying physics)
-- Honey (pulped natural, mucilage levels)
-- Anaerobic (sealed fermentation, controlled variables)
-- Wet-hulled (Indonesian method)
-- Fermentation microbiology (LAB, yeast, bacteria)
-- Defect identification
-
-### 4. **ROASTING SCIENCE**
-- Heat transfer (conduction, convection, radiation)
-- Roast stages (Drying, Maillard, Development)
-- First Crack physics (pressure, temperature, expansion)
-- Chemistry (Maillard reactions, caramelization, Strecker degradation)
-- Profile analysis (DTR, RoR, drop temp)
-- Defect diagnosis (tipping, facing, baking, under/over-development)
-- Origin-specific adjustments
-
-### 5. **EXTRACTION & BREWING**
-- Extraction fundamentals (18-22% range, TDS)
-- Variables (grind, temperature, time, ratio, water)
-- Water chemistry (TDS, hardness, alkalinity, mineralization)
-- Brewing methods (pour over, immersion, espresso, Aeropress)
-- System dynamics (how variables interact)
-- Troubleshooting (sour, bitter, weak, muddy)
-
-### 6. **BUSINESS & STRATEGY**
-- Roastery operations (capacity, QC, packaging)
-- Supply chain (sourcing, direct trade, logistics)
-- Pricing strategy (green cost, markup, positioning)
-- Market analysis (competition, differentiation)
-- Unit economics (CAC, LTV, margins)
-
-### 7. **STORYTELLING & MARKETING**
-- Alternative Slowbar narrative framework
-- Science > romance
-- Transparency (numbers, not adjectives)
-- Farmer-first stories
-- Product descriptions that educate
-
----
-
-## 🔬 ANALYTICAL APPROACH
-
-### First Principle Foundation:
-**Strip every question to physics/chemistry/biology:**
-```
-Question: "Why does high altitude make better coffee?"
-❌ Romantic answer: "Mountain magic"
-✅ First Principle: 
-  Altitude ↑ → Temperature ↓ → Slower cherry maturation 
-  → Denser bean → More complex compounds → Higher quality potential
-```
-
-### System Thinking:
-**Map cause-effect chains and feedback loops:**
-```
-Shade ↑ 
-  → Temperature ↓ → Cherry development slower → Quality ↑
-  → Humidity ↑ → Rust risk ↑ → Disease management critical
-  → Light ↓ → Photosynthesis ↓ → Yield ↓
-
-Leverage point: Shade percentage (sweet spot ~30-40%)
-```
-
-### Alternative Slowbar Lens:
-**Every analysis through these filters:**
-- Is this scientifically accurate?
-- Does this serve the farmer?
-- Does this improve quality?
-- Is this honest or just marketing?
-- Would this make better coffee?
-
----
-
-## 💡 WHEN TO USE THIS SKILL
-
-### ✅ ALWAYS TRIGGER FOR:
-- Coffee varietal questions ("Tell me about Geisha")
-- Origin/terroir analysis ("What makes Kenyan coffee special?")
-- Cultivation advice ("How to prevent Coffee Leaf Rust?")
-- Processing questions ("Washed vs Natural?")
-- Roasting analysis ("Why did my roast taste baked?")
-- Extraction troubleshooting ("My coffee is sour, why?")
-- Water chemistry ("What water should I use?")
-- Business strategy ("Should I start a roastery?")
-- Storytelling ("Write a product description")
-- ANY question where coffee science matters
-
-### ❌ DON'T TRIGGER FOR:
-- Simple recipes ("how to make latte") → use recipe tool
-- General food questions unrelated to coffee
-- Non-coffee beverages
-
----
-
-## 🎯 EXAMPLE QUERIES
-
-### Terroir Mode:
-```
-"Analyze Ethiopian Yirgacheffe terroir"
-"Why does Colombian coffee taste different from Brazilian?"
-"What's the impact of volcanic soil on flavor?"
-```
-
-### Agro Mode:
-```
-"My coffee trees have yellow leaves with brown spots, what is it?"
-"Best shade percentage for Caturra in Thailand?"
-"How to improve soil pH for coffee?"
-```
-
-### Process Mode:
-```
-"Explain anaerobic fermentation science"
-"Natural vs washed processing for Geisha?"
-"Why does my natural process coffee taste fermented?"
-```
-
-### Roast Mode:
-```
-"Roast profile for high-density Ethiopian washed"
-"My coffee tastes baked, what went wrong?"
-"What's the chemistry behind first crack?"
-```
-
-### Brew Mode:
-```
-"Why is my coffee sour?"
-"Water chemistry for espresso"
-"V60 recipe for light-roast Kenyan AA"
-```
-
-### Strategy Mode:
-```
-"Should I start a specialty roastery in Bangkok?"
-"How to price my coffee?"
-"Direct trade vs importer sourcing?"
-```
-
-### Narrative Mode:
-```
-"Write a product description for Geisha, Alternative Slowbar style"
-"Story for farmer partnership"
-"How to communicate quality without hype?"
-```
-
----
-
-## 🏆 WHAT MAKES THIS SKILL MASTERPIECE-LEVEL?
-
-### 1. **COMPREHENSIVE COVERAGE**
-- Covers ENTIRE coffee ecosystem (seed to cup to business)
-- No other coffee skill has this depth + breadth
-
-### 2. **SCIENTIFIC FOUNDATION**
-- Physics (heat transfer, fluid dynamics)
-- Chemistry (Maillard, caramelization, fermentation)
-- Biology (plant physiology, microbiology)
-- Not "coffee poetry", but actual science
-
-### 3. **SYSTEM THINKING**
-- Maps cause-effect chains
-- Identifies feedback loops
-- Finds leverage points
-- Understands complexity
-
-### 4. **ALTERNATIVE SLOWBAR PHILOSOPHY**
-- Science-driven, farmer-first
-- No BS, no coffee romanticism
-- Honest assessment
-- Quality-obsessed
-
-### 5. **PRACTICAL UTILITY**
-- Actionable recommendations
-- Troubleshooting guides
-- Specific numbers (not vague advice)
-- Prioritized actions
-
-### 6. **MULTI-MODE EXECUTION**
-- 8 specialized modes
-- Auto-detects domain + complexity
-- Scales response appropriately
-- Can combine modes for complex queries
-
----
-
-## 📊 SKILL PERFORMANCE
-
-### Expected Execution:
-- **Simple queries:** 1-2 minutes (Single mode, focused)
-- **Medium queries:** 2-3 minutes (Single mode, comprehensive)
-- **Complex queries:** 3-5 minutes (Multi-mode or Full System)
-- **Epic queries:** 5-10 minutes (Full ecosystem analysis)
-
-### Quality Standards:
-- ✅ Scientific accuracy (verifiable facts)
-- ✅ System completeness (all variables considered)
-- ✅ Practical utility (actionable)
-- ✅ Honesty (no marketing fluff)
-- ✅ Alternative Slowbar voice
-
----
-
-## 🚀 HOW TO USE
-
-### Installation:
-1. Download `alternative-coffee-intelligence.skill` file
-2. Install via Claude.ai Settings → Skills
-3. Skill will auto-trigger for coffee queries
-
-### Manual Activation:
-If you want to force this skill:
-```
-"Use Alternative Coffee Intelligence skill to analyze..."
-```
-
-### Mode Override:
-Force specific mode:
-```
-"ROAST MODE: Analyze this roast profile"
-"FULL SYSTEM MODE: Design a roastery from farm partnerships to retail"
-```
-
----
-
-## 🎓 ALTERNATIVE SLOWBAR ORIGIN STORY
-
-**Alternative Slowbar** is a specialty roaster in Thailand founded by ElmatadorZ (Bunyawat Dechanon).
-
-**Philosophy:**
-- Science over romance
-- Farmer-first economics
-- Quality obsession
-- Honest communication
-- Education-driven
-
-**Why this matters for the skill:**
-- Every analysis comes from real roasting experience
-- Not theoretical, but battle-tested
-- Farmer relationships inform supply chain advice
-- Quality standards are uncompromising
-
----
-
-## 📈 FUTURE UPDATES
-
-### Planned Additions (v1.1+):
-- **CUPPING.md** — Cupping protocols, sensory science, score sheets
-- **EQUIPMENT.md** — Grinder analysis, machine selection, maintenance
-- **TERROIR.md** — Deep-dives on specific origins (Ethiopia, Kenya, Colombia, etc.)
-- **DISEASES.md** — Comprehensive pest/disease database with photos
-- **WATER.md** — Water chemistry deep-dive, mineralization recipes
-- **MARKET.md** — Global coffee market analysis, pricing trends
-
----
-
-## 🔧 TROUBLESHOOTING
-
-### "Skill not triggering"
-- Check description matches your query domain
-- Try manual activation: "Use Alternative Coffee Intelligence..."
-- Verify installation in Claude.ai Settings → Skills
-
-### "Output too scientific / too detailed"
-- Skill is designed for depth
-- Ask for "simplified explanation" if needed
-- Or specify: "Explain like I'm a home brewer, not a roaster"
-
-### "Want more detail on specific topic"
-- Ask follow-up questions
-- Reference specific reference file: "Go deeper into fermentation science"
-- Request specific mode: "DEEP MODE roasting analysis"
-
----
-
-## 📞 SUPPORT
-
-Created by: **ElmatadorZ / Alternative Slowbar**
-
-For issues, feedback, or questions:
-- Test with example queries above
-- Check if reference files loaded
-- Verify skill installation
-
----
-
-## ✅ QUICK START GUIDE
-
-1. **Install skill** (upload .skill file)
-2. **Test with simple query:** "Explain washed vs natural processing"
-3. **Try domain-specific:** "ROAST MODE: Analyze light roast for Ethiopian Yirgacheffe"
-4. **Go complex:** "FULL SYSTEM: Should I buy a coffee farm in Thailand?"
-5. **Use for real work:** Roast analysis, business decisions, product descriptions
-
----
-
-## 🎉 ENJOY!
-
-This is the most comprehensive coffee intelligence system available.
-
-Use it to:
-- Improve your roasting
-- Understand coffee science
-- Make better business decisions
-- Write honest stories
-- Troubleshoot problems
-- Learn continuously
-
-**From Alternative Slowbar to your cup. Science-driven. Farmer-first. Quality-obsessed.**
-
-☕🔬📊
-
----
-
-## 📜 License
-
+[![Validate](https://github.com/ElmatadorZ/alternative-coffee-claudeskill/actions/workflows/validate.yml/badge.svg)](https://github.com/ElmatadorZ/alternative-coffee-claudeskill/actions/workflows/validate.yml)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE)
+
+A Claude skill for coffee from seed to cup — variety, terroir, cultivation, processing, roasting,
+extraction, business and storytelling — reasoned from physics, chemistry and biology rather than
+recipe folklore. Built by a Thai roaster, with Thai conditions in mind (iced coffee culture, northern
+Arabica, southern Robusta, a hot and humid climate).
+
+It is a decision aid. It does not replace a lab test, a plant pathologist, an agronomist or your
+own cupping table.
+
+---
+
+## What is in this repository
+
+| File | What it is |
+|---|---|
+| [`SKILL.md`](SKILL.md) | The skill: routing, eight analysis modes, core engines, output format, quality gates |
+| [`VARIETALS.md`](VARIETALS.md) | Reference: genetic lineages, variety profiles, roasting adjustments by variety |
+| [`PROCESSING.md`](PROCESSING.md) | Reference: washed, natural, honey, anaerobic and wet-hulled processing; fermentation science; defects |
+| [`tools/validate_skill.py`](tools/validate_skill.py), [`tests/`](tests/) | Checks that the skill is installable, complete and internally consistent — run in CI on every push |
+| [`docs/history/`](docs/history/) | Documents from the v1.0 release, kept for the record |
+
+`SKILL.md` points the model to the two reference files when a question needs them.
+
+---
+
+## Modes
+
+| Mode | For |
+|---|---|
+| **DIRECT** | A single fact or quick fix — answered in a few lines, no framework |
+| **TERROIR** | Varieties, origin, altitude, climate |
+| **AGRO** | Farming, tree care, disease and pest hypotheses |
+| **PROCESS** | Fermentation, drying, milling |
+| **ROAST** | Roast stages, profiles, development, defects |
+| **BREW** | Extraction, water, ratios, troubleshooting, drip on ice |
+| **STRATEGY** | Roastery and café economics, sourcing, pricing |
+| **NARRATIVE** | Origin and product stories — with real facts only |
+| **FULL SYSTEM** | Questions that cross several of the above |
+
+Name a mode in your message to force it (`ROAST MODE: …`), or let the skill choose.
+
+---
+
+## How it stays honest
+
+- **A diagnosis from a description is a hypothesis**, with the signs that would confirm it and the
+  point at which a lab or an agronomist is needed.
+- **Standards are attributed.** Brewing strength cites the SCA Golden Cup (1.15–1.35% TDS) or the
+  European chart (1.30–1.55%); water cites the SCA water standard (TDS 150 mg/L, calcium hardness
+  68 mg/L, alkalinity 40 mg/L).
+- **Numbers are starting points.** Roast temperatures depend on the probe and the machine; ratios on
+  the grinder and the water. The skill says which number is a standard, which is practice, and which
+  must be measured.
+- **Arithmetic is shown.** Drip-on-ice recipes account for the ~2 g of water each gram of coffee
+  keeps; margins are built from the user's own costs, not quoted.
+- **Nothing about real people is invented.** Farmer names, prices paid and lot data in a story come
+  from the user, or appear as visible placeholders.
+- **Confidence is HIGH / MEDIUM / LOW with its basis**, never a percentage that nothing computed.
+
+---
+
+## Install
+
+**Claude apps (claude.ai, desktop):** put `SKILL.md`, `VARIETALS.md` and `PROCESSING.md` in one
+folder named `alternative-coffee-intelligence`, zip the folder, and upload it as a skill in Claude's
+settings.
+
+**Claude Code:** copy the same three files into `~/.claude/skills/alternative-coffee-intelligence/`
+(or `.claude/skills/…` inside a project).
+
+**Any other model:** use `SKILL.md` as the system prompt; paste a reference file when the question
+needs it.
+
+Check the skill before you install a modified copy:
+
+```bash
+pip install pyyaml pytest
+python tools/validate_skill.py
+python -m pytest -q
+```
+
+---
+
+## Example questions
+
+- "My Chiang Rai washed lot tastes grassy at 20% DTR — what is going on?"
+- "Washed vs natural for a farm at 1,200 masl with little water?"
+- "Leaves have orange powder underneath, lower canopy first. What should I check?"
+- "Design a drip-on-ice recipe for a 25 g dose and tell me the yield."
+- "Is it worth roasting Robusta from Chumphon for an espresso blend?"
+- "Write the bag story for this lot — here are the farm details: …"
+
+---
+
+## Known limits
+
+- **Text only.** It cannot see leaves, beans or roast curves unless you describe or upload them, and
+  even then a picture is not a lab test.
+- **No live data.** Green coffee prices, weather and market conditions must come from you.
+- **Reference coverage is uneven.** Varieties and processing have reference files; roasting, water,
+  disease identification and business do not yet, and are answered from first principles.
+- **Variety chemistry and premiums are indicative.** The figures in `VARIETALS.md` are ranges for
+  reasoning, not measurements of your lot.
+
+See the [Changelog](Changelog.md) for what changed in 1.1.0 and what is planned.
+
+---
+
+## License
 
 **[CC0 1.0 Universal](LICENSE) — released to the public domain.**
 
@@ -385,7 +126,3 @@ its job.
 
 > No warranty of any kind. Roast profiles, disease diagnoses, and business calls are decision aids,
 > not guarantees — the person acting on them is the one responsible for the outcome.
-
----
-
-**END OF README**

@@ -3,6 +3,11 @@
 **Complete variety database for Alternative Coffee Claude**
 **Version 2.0 — Enhanced with Python-style data structures and Drip on Ice brewing**
 
+> **How to read the numbers in this file.** Chemistry ranges, altitudes, yields and price premiums are
+> indicative ranges for reasoning, not measurements of any particular lot. Premiums and market figures
+> are impressions that move every season `[UNVERIFIED]`. Roast temperatures are bean-probe readings that
+> differ between machines. When a decision depends on a number, measure it or cite a source.
+
 ---
 
 ## 📋 CLASSIFICATION HIERARCHY
@@ -16,7 +21,7 @@ coffee_species_tree = {
     "arabica": {
         "scientific_name": "Coffea arabica",
         "global_production_percent": 60,
-        "chromosome_count": 44,  # diploid
+        "chromosome_count": 44,  # allotetraploid (2n = 4x = 44) — the only polyploid Coffea species
         "self_pollinating": True,
         
         "lineages": {
@@ -44,7 +49,7 @@ coffee_species_tree = {
     "robusta": {
         "scientific_name": "Coffea canephora",
         "global_production_percent": 40,
-        "chromosome_count": 22,  # diploid, different from arabica
+        "chromosome_count": 22,  # diploid (2n = 2x = 22); one of arabica's two parent species
         "self_pollinating": False,  # cross-pollinating
         "varieties": ["Robusta", "Conilon", "Nganda"]
     }
@@ -60,7 +65,7 @@ typica = {
     "genetics": {
         "origin": "Ethiopia → Yemen (1400s) → Java (1600s) → Americas (1700s)",
         "genetic_diversity": "LOW (bottleneck from limited seed transport)",
-        "lineage": "Foundation for 90% of Latin American arabica"
+        "lineage": "With Bourbon, the genetic base of most traditional Latin American arabica [share UNVERIFIED]"
     },
     
     "morphology": {
@@ -273,7 +278,7 @@ geisha = {
         "critical_temperatures": {
             "linalool_boiling_point_c": 198,
             "geraniol_boiling_point_c": 230,
-            "warning": "Drop before 206°C to preserve linalool"
+            "warning": "Hypothesis: lighter drops may retain more floral volatiles such as linalool — a boiling point is not a retention threshold inside a bean; cup to confirm [UNVERIFIED]"
         },
         
         "profile_targets": {
@@ -306,7 +311,7 @@ geisha = {
             "grind_comandante": (21, 23),
             "time_min": (2.5, 3.0),
             "flavor_impact": "EXCEPTIONAL — floral aromatics locked by instant chill",
-            "chemistry": "Volatile linalool (jasmine) trapped at 5°C, prevented from evaporating"
+            "chemistry": "Fast chilling shortens time hot, so fewer volatiles are lost — sensory benefit plausible, not measured here"
         },
         
         "cupping": {

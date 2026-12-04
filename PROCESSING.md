@@ -2,6 +2,11 @@
 
 **Comprehensive processing intelligence for Alternative Coffee Claude**
 
+> **How to read the numbers in this file.** Chemistry ranges, altitudes, yields and price premiums are
+> indicative ranges for reasoning, not measurements of any particular lot. Premiums and market figures
+> are impressions that move every season `[UNVERIFIED]`. Fermentation times and temperatures depend on
+> altitude, ambient temperature and microbial load. When a decision depends on a number, measure it or cite a source.
+
 ---
 
 ## 🎯 PROCESSING OVERVIEW
