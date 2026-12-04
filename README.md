@@ -22,7 +22,7 @@ own cupping table.
 | [`SKILL.md`](SKILL.md) | The skill: routing, eight analysis modes, core engines, output format, quality gates |
 | [`VARIETALS.md`](VARIETALS.md) | Reference: genetic lineages, variety profiles, roasting adjustments by variety |
 | [`PROCESSING.md`](PROCESSING.md) | Reference: washed, natural, honey, anaerobic and wet-hulled processing; fermentation science; defects |
-| [`REFERENCES.md`](REFERENCES.md) | 13 verified sources behind the `[R#]` tags, and the evidence levels every claim is held to |
+| [`REFERENCES.md`](REFERENCES.md) | 22 verified sources behind the `[R#]` tags, and the evidence levels every claim is held to |
 | [`tools/validate_skill.py`](tools/validate_skill.py), [`tests/`](tests/) | Checks that the skill is installable, complete and internally consistent — run in CI on every push |
 | [`docs/history/`](docs/history/) | Documents from the v1.0 release, kept for the record |
 
@@ -115,8 +115,9 @@ python -m pytest -q
   disease identification and business do not yet, and are answered from first principles.
 - **Variety chemistry and premiums are indicative.** `VARIETALS.md` uses species-level composition
   ranges [R9]; variety-level chemistry and price premiums are not yet sourced.
-- **Some practice is still unsourced.** Roast-stage temperatures, DTR ranges and extraction order are
-  labelled as practice; `REFERENCES.md` lists what still needs a source.
+- **Some practice is still unsourced.** Roast-stage temperatures, the first-crack temperature, DTR
+  targets, rate-of-rise rules and roast-defect diagnosis are labelled as practice; `REFERENCES.md`
+  lists what still needs a source.
 
 See the [Changelog](Changelog.md) for what changed in 1.1.0 and what is planned.
 
